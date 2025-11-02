@@ -1,0 +1,39 @@
+{
+  "name": "SoundWave AI - Your Sound Revolution",
+  "short_name": "SoundWave AI",
+  "description": "Modern, AI-powered music player with intelligent playlist generation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1F2937",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Library",
+      "short_name": "Library",
+      "description": "View your music library",
+      "url": "/?page=library"
+    },
+    {
+      "name": "AI Playlists",
+      "short_name": "AI Mixes",
+      "description": "Create AI-powered playlists",
+      "url": "/?page=ai-mixes"
+    }
+  ]
+}
+

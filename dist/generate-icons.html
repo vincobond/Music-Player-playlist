@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Generator for SoundWave AI</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1F2937;
+            color: white;
+        }
+        .icon-preview {
+            width: 200px;
+            height: 200px;
+            margin: 20px auto;
+            border-radius: 40px;
+            background: linear-gradient(135deg, #2563EB, #F472B6, #F59E0B);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            box-shadow: 0 10px 40px rgba(37, 99, 235, 0.3);
+        }
+        .download-info {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .instruction {
+            background: rgba(37, 99, 235, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        button {
+            background: linear-gradient(135deg, #2563EB, #F472B6);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>🎵 SoundWave AI Icon Generator</h1>
+    <div class="icon-preview">🎵</div>
+    
+    <div class="instruction">
+        <h3>📱 Instructions to Generate Icons:</h3>
+        <ol>
+            <li>Open this page in your browser</li>
+            <li>Right-click on the icon preview above</li>
+            <li>Select "Inspect" or "Inspect Element"</li>
+            <li>Use a browser extension or screenshot tool to save as PNG</li>
+            <li>Or use online tools like <a href="https://realfavicongenerator.net" target="_blank" style="color: #F472B6;">RealFaviconGenerator</a></li>
+        </ol>
+    </div>
+    
+    <div class="download-info">
+        <h3>🎨 Icon Specifications:</h3>
+        <ul>
+            <li><strong>192x192:</strong> Android app icon</li>
+            <li><strong>512x512:</strong> Large Android/PWA icon</li>
+            <li><strong>180x180:</strong> Apple touch icon</li>
+            <li><strong>96x96:</strong> General purpose</li>
+            <li><strong>32x32:</strong> Favicon</li>
+            <li><strong>16x16:</strong> Small favicon</li>
+        </ul>
+    </div>
+    
+    <div class="instruction">
+        <h3>🚀 Quick Setup:</h3>
+        <p>For development, you can use a simple SVG icon. Create a file called <code>favicon.svg</code> in the public folder with the music note emoji or a custom design.</p>
+    </div>
+    
+    <script>
+        // Add some animation
+        const icon = document.querySelector('.icon-preview');
+        setInterval(() => {
+            icon.style.transform = 'rotate(5deg)';
+            setTimeout(() => {
+                icon.style.transform = 'rotate(-5deg)';
+            }, 200);
+        }, 1000);
+    </script>
+</body>
+</html>
+
